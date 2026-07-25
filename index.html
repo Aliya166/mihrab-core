@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Mihrab.core — молитвенные коврики с доставкой по Казахстану. Спокойный дизайн, комфорт и эстетика.">
+
+    <title>Mihrab.core — молитвенные коврики</title>
+
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Иконки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Верхняя информационная строка -->
+    <div class="announcement">
+        <p>Доставка по всему Казахстану</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header__container">
+
+            <a href="index.html" class="logo" aria-label="Mihrab.core — главная">
+                <span class="logo__name">Mihrab</span>
+                <span class="logo__dot">.core</span>
+            </a>
+
+            <nav class="navigation" id="navigation">
+                <a href="#catalog" class="navigation__link">Каталог</a>
+                <a href="#about" class="navigation__link">О бренде</a>
+                <a href="reservation.html" class="navigation__link">
+                    Оформить заказ
+                </a>
+                <a href="contacts.html" class="navigation__link">Контакты</a>
+            </nav>
+
+            <div class="header__actions">
+
+                <!-- Замени ссылки на реальные -->
+                <a href="https://www.instagram.com/mihrab.core?igsh=MWJuZG44MDd6YjA0YQ%3D%3D&utm_source=qr"
+                    class="header__social" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://wa.me/77083383730" class="header__social" target="_blank" rel="noopener noreferrer"
+                    aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero__overlay"></div>
+
+            <div class="container hero__content">
+                <p class="hero__eyebrow">Коврики для молитвы</p>
+
+                <h1 class="hero__title">
+                    Духовный ориентир, направляющий сердце к Каабе
+                </h1>
+
+                <p class="hero__description">
+                    Каждая молитва начинается здесь.
+                </p>
+
+                <div class="hero__buttons">
+                    <a href="#catalog" class="button button--primary">
+                        Смотреть каталог
+                    </a>
+
+                    <a href="#how-to-order" class="button button--light">
+                        Как оформить заказ
+                    </a>
+                </div>
+            </div>
+
+            <a href="#about" class="hero__scroll" aria-label="Прокрутить вниз">
+                <span>Листайте вниз</span>
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </section>
+
+        <!-- Вступление -->
+        <section class="introduction section" id="about">
+            <div class="container introduction__container">
+
+                <div class="section-heading reveal">
+                    <p class="section-heading__eyebrow">Mihrab.core</p>
+
+                    <h2 class="section-heading__title">
+                        Ваш Mihrab - в наличии и по индивидуальному заказу
+                    </h2>
+                </div>
+
+                <div class="introduction__content reveal">
+                    <p>
+                        Доставка по всему миру 🌍
+                    </p>
+
+                    <p>
+                        • Роспись арабской каллиграфией<br>
+                        • Подарочная упаковка<br>
+                        • Эстетика, качество и комфорт — в каждой детали для вашего поклонения.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =========================================
+     COLLECTIONS
+========================================== -->
+
+        <section class="collections section" id="catalog">
+
+            <div class="container">
+
+                <div class="collections__heading reveal">
+
+                    <div class="section-heading">
+
+                        <p class="section-heading__eyebrow">
+                            Коллекции Mihrab.core
+                        </p>
+
+                        <h2 class="section-heading__title">
+                            Найдите свой Mihrab
+                        </h2>
+
+                    </div>
+
+                    <p class="collections__intro">
+                        Две коллекции, объединённые одной идеей —
+                        эстетикой, комфортом и вниманием к каждому
+                        моменту поклонения.
+                    </p>
+
+                </div>
+
+
+                <!-- =====================================
+             COLLECTION 01
+        ====================================== -->
+
+                <article class="collection collection--first reveal" data-collection-slider>
+
+                    <div class="collection__gallery">
+
+                        <div class="collection__image-wrapper">
+
+                            <img src="images/collection-01-01.jpg" alt="Коллекция Dela Colection — модель 1"
+                                class="collection__image is-active" data-slide>
+
+                            <img src="images/collection-01-02.jpg" alt="Коллекция Dela Colection — модель 2"
+                                class="collection__image" data-slide>
+
+
+                            <!-- Стрелки -->
+
+                            <button class="collection-arrow collection-arrow--prev" type="button" data-prev
+                                aria-label="Предыдущее фото">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </button>
+
+
+                            <button class="collection-arrow collection-arrow--next" type="button" data-next
+                                aria-label="Следующее фото">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+
+                            <!-- Номер фотографии -->
+
+                            <div class="collection__counter">
+
+                                <span data-current>
+                                    01
+                                </span>
+
+                                <span class="collection__counter-line"></span>
+
+                                <span data-total>
+                                    02
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Точки -->
+
+                        <div class="collection__dots" data-dots>
+
+                            <button class="collection-dot is-active" type="button" data-dot="0"
+                                aria-label="Фото 1"></button>
+
+                            <button class="collection-dot" type="button" data-dot="1" aria-label="Фото 2"></button>
+
+                            <button class="collection-dot" type="button" data-dot="2" aria-label="Фото 3"></button>
+
+                            <button class="collection-dot" type="button" data-dot="3" aria-label="Фото 4"></button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="collection__content">
+
+                        <span class="collection__number">
+                            01
+                        </span>
+
+                        <p class="collection__eyebrow">
+                            Первая коллекция
+                        </p>
+
+                        <h3 class="collection__title">
+                            Dala Colection - Этно
+                        </h3>
+
+                        <p class="collection__description">
+                            Коллекция, вдохновлённая наследием Великой степи и культурой тюркских кочевников.
+
+                            Глубокие оттенки, традиционные восточные орнаменты и классические мотивы отсылают к
+                            караванам Шёлкового пути, бескрайним просторам степи и многовековым ремесленным традициям.
+
+                            Каждый коврик становится не только пространством для молитвы, но и частью истории, соединяя
+                            духовность с культурным наследием.
+                        </p>
+
+
+                        <div class="collection__features">
+
+                            <span>
+                                Мягкий материал
+                            </span>
+
+                            <span>
+                                Несколько оттенков
+                            </span>
+
+                            <span>
+                                Под заказ
+                            </span>
+
+                        </div>
+
+
+                        <div class="collection__purchase">
+
+                            <div>
+
+                                <span class="collection__price-label">
+                                    Стоимость
+                                </span>
+
+                                <p class="collection__price">
+                                    20 000 ₸ | 3 500 ₽ | $38
+                                </p>
+
+                            </div>
+
+
+                            <a href="reservation.html?product=Serenity" class="collection__button">
+
+                                <span>
+                                    Заказать
+                                </span>
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================================
+             COLLECTION 02
+        ====================================== -->
+
+                <article class="collection collection--reverse reveal" data-collection-slider>
+
+                    <div class="collection__gallery">
+
+                        <div class="collection__image-wrapper">
+
+                            <img src="images/collection-02-01.jpg" alt="Коллекция Desert Veil — модель 1"
+                                class="collection__image is-active" data-slide>
+
+                            <img src="images/collection-02-02.jpg" alt="Коллекция Desert Veil — модель 2"
+                                class="collection__image" data-slide>
+
+                            <img src="images/collection-02-03.jpg" alt="Коллекция Desert Veil — модель 3"
+                                class="collection__image" data-slide>
+
+                            <img src="images/collection-02-04.jpg" alt="Коллекция Desert Veil — модель 4"
+                                class="collection__image" data-slide>
+
+                            <img src="images/collection-02-05.jpg" alt="Коллекция Desert Veil — модель 5"
+                                class="collection__image" data-slide>
+
+                            <img src="images/collection-02-06.jpg" alt="Коллекция Desert Veil — модель 6"
+                                class="collection__image" data-slide>
+
+
+                            <button class="collection-arrow collection-arrow--prev" type="button" data-prev
+                                aria-label="Предыдущее фото">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </button>
+
+
+                            <button class="collection-arrow collection-arrow--next" type="button" data-next
+                                aria-label="Следующее фото">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+
+                            <div class="collection__counter">
+
+                                <span data-current>
+                                    01
+                                </span>
+
+                                <span class="collection__counter-line"></span>
+
+                                <span data-total>
+                                    06
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="collection__dots" data-dots>
+
+                            <button class="collection-dot is-active" type="button" data-dot="0"
+                                aria-label="Фото 1"></button>
+
+                            <button class="collection-dot" type="button" data-dot="1" aria-label="Фото 2"></button>
+
+                            <button class="collection-dot" type="button" data-dot="2" aria-label="Фото 3"></button>
+
+                            <button class="collection-dot" type="button" data-dot="3" aria-label="Фото 4"></button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="collection__content">
+
+                        <span class="collection__number">
+                            02
+                        </span>
+
+                        <p class="collection__eyebrow">
+                            Вторая коллекция
+                        </p>
+
+                        <h3 class="collection__title">
+                            Desert Veil - Покров пустыни
+                        </h3>
+
+                        <p class="collection__description">
+                            Иногда красота не нуждается в ярких красках. Она рождается в спокойствии.
+
+                            Desert Veil вдохновлена природными оттенками пустыни — песком, камнем, ночным небом и
+                            зеленью редких оазисов.
+
+                            Мягкая фактура, сдержанная палитра и изысканный орнамент создают спокойную эстетику для
+                            ежедневной молитвы. Выберите оттенок, который станет частью ваших сокровенных моментов
+                            поклонения.
+                        </p>
+
+
+                        <div class="collection__features">
+
+                            <span>
+                                Авторский дизайн
+                            </span>
+
+                            <span>
+                                Подарочная упаковка
+                            </span>
+
+                            <span>
+                                Персонализация
+                            </span>
+
+                        </div>
+
+
+                        <div class="collection__purchase">
+
+                            <div>
+
+                                <span class="collection__price-label">
+                                    Стоимость
+                                </span>
+
+                                <p class="collection__price">
+                                    5 000 ₸ | 1 000 ₽ | $10
+                                </p>
+
+                            </div>
+
+
+                            <a href="reservation.html?product=Signature" class="collection__button">
+
+                                <span>
+                                    Заказать
+                                </span>
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+             COLLECTION 03
+        ====================================== -->
+
+                <article class="collection collection--first reveal" data-collection-slider>
+
+                    <div class="collection__gallery">
+
+                        <div class="collection__image-wrapper">
+
+                            <img src="images/collection-03-01.jpg" alt="Коллекция Rawda — модель 1"
+                                class="collection__image is-active" data-slide>
+
+                            <img src="images/collection-03-02.jpg" alt="Коллекция Rawda — модель 2"
+                                class="collection__image" data-slide>
+
+                            <img src="images/collection-03-03.jpg" alt="Коллекция Rawda — модель 3"
+                                class="collection__image" data-slide>
+
+
+                            <!-- Стрелки -->
+
+                            <button class="collection-arrow collection-arrow--prev" type="button" data-prev
+                                aria-label="Предыдущее фото">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </button>
+
+
+                            <button class="collection-arrow collection-arrow--next" type="button" data-next
+                                aria-label="Следующее фото">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+
+                            <!-- Номер фотографии -->
+
+                            <div class="collection__counter">
+
+                                <span data-current>
+                                    01
+                                </span>
+
+                                <span class="collection__counter-line"></span>
+
+                                <span data-total>
+                                    03
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Точки -->
+
+                        <div class="collection__dots" data-dots>
+
+                            <button class="collection-dot is-active" type="button" data-dot="0"
+                                aria-label="Фото 1"></button>
+
+                            <button class="collection-dot" type="button" data-dot="1" aria-label="Фото 2"></button>
+
+                            <button class="collection-dot" type="button" data-dot="2" aria-label="Фото 3"></button>
+
+                            <button class="collection-dot" type="button" data-dot="3" aria-label="Фото 4"></button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="collection__content">
+
+                        <span class="collection__number">
+                            03
+                        </span>
+
+                        <p class="collection__eyebrow">
+                            третья коллекция
+                        </p>
+
+                        <h3 class="collection__title">
+                            Rawda - Рауда
+                        </h3>
+
+                        <p class="collection__description">
+                            Коллекция, вдохновлённая образом цветущего сада — места покоя, красоты и внутренней
+                            гармонии.
+
+                            Утончённые орнаменты, мягкие линии и благородные оттенки создают ощущение спокойствия и
+                            наполняют пространство особой атмосферой.
+
+                            Rawda создана для тех, кто ищет в деталях не только эстетику, но и чувство умиротворения.
+                            Коврик становится личным пространством для молитвы — местом, к которому хочется возвращаться
+                            снова и снова.
+                        </p>
+
+
+                        <div class="collection__features">
+
+                            <span>
+                                Мягкий материал
+                            </span>
+
+                            <span>
+                                Несколько оттенков
+                            </span>
+
+                            <span>
+                                Под заказ
+                            </span>
+
+                        </div>
+
+
+                        <div class="collection__purchase">
+
+                            <div>
+
+                                <span class="collection__price-label">
+                                    Стоимость
+                                </span>
+
+                                <p class="collection__price">
+                                    20 000 ₸ | 3 500 ₽ | $38
+                                </p>
+
+                            </div>
+
+
+                            <a href="reservation.html?product=Serenity" class="collection__button">
+
+                                <span>
+                                    Заказать
+                                </span>
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- =====================================
+             COLLECTION 04
+        ====================================== -->
+
+                <article class="collection collection--reverse reveal" data-collection-slider>
+
+                    <div class="collection__gallery">
+
+                        <div class="collection__image-wrapper">
+
+                            <img src="images/collection-04-01.jpg" alt="Коллекция Qalam — модель 1"
+                                class="collection__image is-active" data-slide>
+
+                            <img src="images/collection-04-02.jpg" alt="Коллекция Qalam — модель 2"
+                                class="collection__image" data-slide>
+
+
+                            <button class="collection-arrow collection-arrow--prev" type="button" data-prev
+                                aria-label="Предыдущее фото">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </button>
+
+
+                            <button class="collection-arrow collection-arrow--next" type="button" data-next
+                                aria-label="Следующее фото">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+
+                            <div class="collection__counter">
+
+                                <span data-current>
+                                    01
+                                </span>
+
+                                <span class="collection__counter-line"></span>
+
+                                <span data-total>
+                                    02
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="collection__dots" data-dots>
+
+                            <button class="collection-dot is-active" type="button" data-dot="0"
+                                aria-label="Фото 1"></button>
+
+                            <button class="collection-dot" type="button" data-dot="1" aria-label="Фото 2"></button>
+
+                            <button class="collection-dot" type="button" data-dot="2" aria-label="Фото 3"></button>
+
+                            <button class="collection-dot" type="button" data-dot="3" aria-label="Фото 4"></button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="collection__content">
+
+                        <span class="collection__number">
+                            04
+                        </span>
+
+                        <p class="collection__eyebrow">
+                            четвертая коллекция
+                        </p>
+
+                        <h3 class="collection__title">
+                            Qalam - Калам
+                        </h3>
+
+                        <p class="collection__description">
+                            Коллекция Qalam вдохновлена красотой арабской каллиграфии — искусства, которое на протяжении
+                            веков украшало мечети, рукописи и архитектурные шедевры исламского мира. .Плавные очертания,
+                            глубокие оттенки и плавные линии создают дизайн, который выглядит современно, сохраняя связь
+                            с исламским наследием.
+
+                            Каждый коврик — Искусство, воплощенное в молитвенном коврике
+                        </p>
+
+
+                        <div class="collection__features">
+
+                            <span>
+                                Авторский дизайн
+                            </span>
+
+                            <span>
+                                Подарочная упаковка
+                            </span>
+
+                            <span>
+                                Персонализация
+                            </span>
+
+                        </div>
+
+
+                        <div class="collection__purchase">
+
+                            <div>
+
+                                <span class="collection__price-label">
+                                    Стоимость
+                                </span>
+
+                                <p class="collection__price">
+                                    20 000 ₸ | 3 500 ₽ | $38
+                                </p>
+
+                            </div>
+
+
+                            <a href="reservation.html?product=Signature" class="collection__button">
+
+                                <span>
+                                    Заказать
+                                </span>
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Особенности -->
+        <section class="advantages section">
+            <div class="container">
+
+                <div class="section-heading section-heading--center reveal">
+                    <p class="section-heading__eyebrow">Наши ценности</p>
+
+                    <h2 class="section-heading__title">
+                        Внимание к важному
+                    </h2>
+                </div>
+
+                <div class="advantages__grid">
+
+                    <article class="advantage reveal">
+                        <span class="advantage__number">01</span>
+
+                        <i class="fa-regular fa-gem advantage__icon"></i>
+
+                        <h3 class="advantage__title">Качество</h3>
+
+                        <p class="advantage__text">
+                            Мягкие и приятные материалы, выбранные для
+                            комфортного ежедневного использования.
+                        </p>
+                    </article>
+
+                    <article class="advantage reveal">
+                        <span class="advantage__number">02</span>
+
+                        <i class="fa-regular fa-moon advantage__icon"></i>
+
+                        <h3 class="advantage__title">Спокойный дизайн</h3>
+
+                        <p class="advantage__text">
+                            Сдержанные оттенки и лаконичные узоры,
+                            гармонично дополняющие интерьер.
+                        </p>
+                    </article>
+
+                    <article class="advantage reveal">
+                        <span class="advantage__number">03</span>
+
+                        <i class="fa-solid fa-box-open advantage__icon"></i>
+
+                        <h3 class="advantage__title">Бережная упаковка</h3>
+
+                        <p class="advantage__text">
+                            Каждый заказ аккуратно подготавливается
+                            и упаковывается перед отправкой.
+                        </p>
+                    </article>
+
+                    <article class="advantage reveal">
+                        <span class="advantage__number">04</span>
+
+                        <i class="fa-solid fa-location-dot advantage__icon"></i>
+
+                        <h3 class="advantage__title">По всему миру</h3>
+
+                        <p class="advantage__text">
+                            После получения заявки мы свяжемся с вами
+                            и согласуем удобный способ доставки.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Как заказать -->
+        <section class="order-process section" id="how-to-order">
+            <div class="container order-process__container">
+
+                <div class="order-process__content reveal">
+                    <p class="section-heading__eyebrow">
+                        Простой заказ
+                    </p>
+
+                    <h2 class="section-heading__title">
+                        Как оформить заявку
+                    </h2>
+
+                    <p class="order-process__description">
+                        Оплачивать заказ непосредственно на сайте не нужно.
+                        После отправки формы владелица Mihrab.core лично
+                        свяжется с вами, подтвердит наличие и расскажет
+                        о доставке и оплате.
+                    </p>
+
+                    <a href="reservation.html" class="button button--primary">
+                        Оформить заказ
+                    </a>
+                </div>
+
+                <div class="order-steps">
+
+                    <article class="order-step reveal">
+                        <span class="order-step__number">01</span>
+
+                        <div>
+                            <h3>Выберите коврик</h3>
+                            <p>
+                                Найдите подходящую модель в каталоге
+                                и нажмите кнопку «Заказать».
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="order-step reveal">
+                        <span class="order-step__number">02</span>
+
+                        <div>
+                            <h3>Заполните форму</h3>
+                            <p>
+                                Укажите имя, номер телефона, город
+                                и удобный способ связи.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="order-step reveal">
+                        <span class="order-step__number">03</span>
+
+                        <div>
+                            <h3>Дождитесь подтверждения</h3>
+                            <p>
+                                Мы свяжемся с вами для подтверждения
+                                наличия, оплаты и доставки.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Social CTA -->
+        <section class="social-cta">
+            <div class="container social-cta__container reveal">
+
+                <div>
+                    <p class="social-cta__eyebrow">
+                        Следите за Mihrab.core
+                    </p>
+
+                    <h2 class="social-cta__title">
+                        Новинки и детали коллекций в социальных сетях
+                    </h2>
+                </div>
+
+                <div class="social-cta__links">
+
+                    <a href="https://www.instagram.com/mihrab.core?igsh=MWJuZG44MDd6YjA0YQ%3D%3D&utm_source=qr"
+                        target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-instagram"></i>
+                        Instagram
+                    </a>
+
+                    <a href="https://wa.me/77083383730" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        WhatsApp
+                    </a>
+
+                    <a href="https://t.me/hhairulummat" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-telegram"></i>
+                        Telegram
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__top">
+
+            <div class="footer__brand">
+                <a href="index.html" class="logo logo--footer">
+                    <span class="logo__name">Mihrab</span>
+                    <span class="logo__dot">.core</span>
+                </a>
+
+                <p>
+                    Духовный ориентир, направляющий сердце к Каабе
+                </p>
+            </div>
+
+            <div class="footer__column">
+                <h3>Навигация</h3>
+
+                <a href="#catalog">Каталог</a>
+                <a href="#about">О бренде</a>
+                <a href="reservation.html">Оформить заказ</a>
+                <a href="contacts.html">Контакты</a>
+            </div>
+
+            <div class="footer__column">
+                <h3>Связаться</h3>
+
+                <a href="https://wa.me/77083383730">
+                    WhatsApp
+                </a>
+
+                <a href="https://t.me/hhairulummat">
+                    Telegram
+                </a>
+
+                <a href="https://www.instagram.com/mihrab.core?igsh=MWJuZG44MDd6YjA0YQ%3D%3D&utm_source=qr">
+                    Instagram
+                </a>
+            </div>
+
+        </div>
+
+        <div class="container footer__bottom">
+            <p>© <span id="currentYear"></span> Mihrab.core</p>
+            <p>Казахстан</p>
+        </div>
+    </footer>
+
+    <!-- Плавающая кнопка WhatsApp -->
+    <a href="https://wa.me/77083383730" class="whatsapp-floating" target="_blank" rel="noopener noreferrer"
+        aria-label="Написать в WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+
+</html>
