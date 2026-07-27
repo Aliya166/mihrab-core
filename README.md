@@ -85,26 +85,6 @@ J’ai réalisé l’ensemble du projet :
 
 ---
 
-## 📸 Aperçu du projet
-
-### Page d'accueil
-
-![Accueil Mihrab.core](screenshots/accueil.png)
-
-### Catalogue
-
-![Catalogue Mihrab.core](screenshots/catalogue.png)
-
-### Réservation
-
-![Réservation Mihrab.core](screenshots/reservation.png)
-
-### Contact
-
-![Contact Mihrab.core](screenshots/contact.png)
-
----
-
 ## 🚀 Statut
 
 Projet client réalisé pour une marque basée au Kazakhstan.
